@@ -46,7 +46,7 @@ Create IronWoven: Age of Industry is an industrial and steampunk Minecraft modpa
 ## Current project status
 
 <!-- IRONWOVEN_AUTO_VERSION -->
-**Current Ironwoven pack version:** `v0.2.133.5` — release `0`, content revision `2`, `133` matching screenshot-listed mod JARs (after documented exclusions), and `5` active accepted bug fixes.
+**Internal generated pack version:** `v0.2.133.5` — release `0`, content revision `2`, `133` matching screenshot-listed mod JARs (after documented exclusions), and `5` active accepted bug fixes.
 
 <!-- IRONWOVEN_CURSEFORGE_STATUS_BEGIN -->
 **CurseForge files (API-verified 2026-11-28T13:11:44Z):** client [v0.2.133.8](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry/files/9867651) (file ID 9867651, uploaded 2026-11-28T11:59:14.883Z) · dedicated server [v0.2.133.8](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry/files/9867779) (file ID 9867779, uploaded 2026-11-28T12:09:37.263Z). **MATCHED version numbers.** The server file is linked from this client in CurseForge metadata. Public availability does not mean internal feature or release qualification is complete.
