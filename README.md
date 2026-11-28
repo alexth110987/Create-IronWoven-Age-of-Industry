@@ -48,9 +48,13 @@ Create IronWoven: Age of Industry is an industrial and steampunk Minecraft modpa
 <!-- IRONWOVEN_AUTO_VERSION -->
 **Current Ironwoven pack version:** `v0.2.133.5` — release `0`, content revision `2`, `133` matching screenshot-listed mod JARs (after documented exclusions), and `5` active accepted bug fixes.
 
-**Status: Public Beta available.** The official [CurseForge project](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry) currently lists client and dedicated-server pack files **v0.1.124.5 Beta**, published 25 November 2026. Download from CurseForge and select the matching file.
+<!-- IRONWOVEN_CURSEFORGE_STATUS_BEGIN -->
+**CurseForge files (API-verified 2026-11-28T13:11:44Z):** client [v0.2.133.8](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry/files/9867651) (file ID 9867651, uploaded 2026-11-28T11:59:14.883Z) · dedicated server [v0.2.133.8](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry/files/9867779) (file ID 9867779, uploaded 2026-11-28T12:09:37.263Z). **MATCHED version numbers.** The server file is linked from this client in CurseForge metadata. Public availability does not mean internal feature or release qualification is complete.
 
-The generated version line above reflects current private development/version state (**v0.2.124.5**); that version was not listed as a published CurseForge file during this check.
+<!-- IRONWOVEN_CHRONOLOGY
+{"record_id":"IRONWOVEN-MAIN-CURSEFORGE-STATUS-20261128-0001","record_type":"automatically_synchronized_curseforge_client_server_file_status","created_at":"unknown","updated_at":"2026-11-28T13:11:44Z","verified_at":"2026-11-28T13:11:44Z","source_ref":["CurseForge API Project 1825081: client file 9867651 v0.2.133.8 (2026-11-28T11:59:14.883Z); server file 9867779 v0.2.133.8 (2026-11-28T12:09:37.263Z); checked 2026-11-28T13:11:44Z.","Public availability does not establish feature-test completion or internal release approval."],"timezone_display":"Europe/Amsterdam","chronology_status":"CURRENT"}
+-->
+<!-- IRONWOVEN_CURSEFORGE_STATUS_END -->
 
 | Component | Current target |
 |---|---|
