@@ -37,9 +37,18 @@ If the modpack has inspired your next factory, railway or engineering adventure,
   <a href="https://paypal.me/SoKkada"><img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-paypal-v2.svg" width="46%" alt="Support the workshop — Donate with PayPal"></a>
 </p>
 
+### 🔧 Keep the workshop running
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-workshop-v2.svg" width="100%" alt="Keep the workshop running: Engineering bay — automation and mod compatibility; Transport depot — trains and exploration; Testing workshop — stability and server packs; Blueprint archive — documentation and improvements.">
+  <a href="https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/blob/main/MOD_INFORMATION.md"><img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-card-engineering-v3.svg" width="48%" alt="Engineering bay — Automation &amp; mod compatibility — open MOD_INFORMATION.md"></a>
+  <a href="https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/blob/main/PROJECT_OVERVIEW.md"><img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-card-transport-v3.svg" width="48%" alt="Transport depot — Trains &amp; exploration — open PROJECT_OVERVIEW.md"></a>
 </p>
+<p align="center">
+  <a href="https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/blob/main/KNOWN_ISSUES.md"><img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-card-testing-v3.svg" width="48%" alt="Testing workshop — Stability &amp; server packs — open KNOWN_ISSUES.md"></a>
+  <a href="https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/blob/main/GETTING_STARTED.md"><img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-card-blueprint-v3.svg" width="48%" alt="Blueprint archive — Documentation &amp; improvements — open GETTING_STARTED.md"></a>
+</p>
+
+<p align="center"><sub>Select a workshop card to explore the project documentation.</sub></p>
 
 
 ### 🤝 Every cog counts
