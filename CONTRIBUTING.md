@@ -21,7 +21,7 @@ Thank you for your interest in Create IronWoven: Age of Industry.
 
 <!-- SPONSOR_SECTION_BEGIN -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/sponsor-banner.svg" alt="Fuel the Age of Industry — Create IronWoven" width="100%">
+  <img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-sponsor-banner-v2.svg" alt="Fuel the Age of Industry — Create IronWoven" width="100%">
 </p>
 
 <p align="center"><strong>BUILD · ENGINEER · EXPLORE · TRANSPORT · AUTOMATE</strong></p>
@@ -33,18 +33,14 @@ Every great factory starts with a single cog. Create IronWoven: Age of Industry 
 If the modpack has inspired your next factory, railway or engineering adventure, your voluntary support can help keep its development moving. Behind every working machine is time spent testing, troubleshooting and refining the experience.
 
 <p align="center">
-  <a href="https://github.com/sponsors/alexth110987"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/GitHub%20Sponsors-Fuel%20development-A86D3B?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=fff4dc&amp;labelColor=273330"></a>
-  <a href="https://paypal.me/SoKkada"><img alt="Support via PayPal" src="https://img.shields.io/badge/PayPal-Support%20the%20workshop-B08A50?style=for-the-badge&amp;logo=paypal&amp;logoColor=fff4dc&amp;labelColor=273330"></a>
+  <a href="https://github.com/sponsors/alexth110987"><img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-github-v2.svg" width="46%" alt="Fuel development — GitHub Sponsors"></a>
+  <a href="https://paypal.me/SoKkada"><img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-paypal-v2.svg" width="46%" alt="Support the workshop — Donate with PayPal"></a>
 </p>
 
-### 🔧 Keep the workshop running
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-workshop-v2.svg" width="100%" alt="Keep the workshop running: Engineering bay — automation and mod compatibility; Transport depot — trains and exploration; Testing workshop — stability and server packs; Blueprint archive — documentation and improvements.">
+</p>
 
-| Workshop | What your support can help with |
-| --- | --- |
-| ⚙️ **Engineering bay** | Mod compatibility, automation and progression testing. |
-| 🚂 **Transport depot** | Refining trains, transport and the overall player experience. |
-| 🏭 **Testing workshop** | Investigating crashes, stability and dedicated server-pack issues. |
-| 📜 **Blueprint archive** | Clearer documentation, troubleshooting and project improvements. |
 
 ### 🤝 Every cog counts
 
