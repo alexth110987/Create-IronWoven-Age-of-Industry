@@ -1,37 +1,36 @@
 <p align="center">
-  <img src="assets/sponsor-banner.svg" alt="Support Create IronWoven: Age of Industry — SoKkada" width="100%">
+  <img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/sponsor-banner.svg" alt="Fuel the Age of Industry — Create IronWoven" width="100%">
 </p>
 
-# 💜 Support Create IronWoven: Age of Industry
+<p align="center"><strong>BUILD · ENGINEER · EXPLORE · TRANSPORT · AUTOMATE</strong></p>
 
-Every great factory starts with a single cog. Create IronWoven is an industrial and steampunk Minecraft modpack focused on engineering, automation, trains, transport and exploration. If you enjoy building your own industrial world, consider supporting the work behind the pack.
+## ⚙️ Fuel the Age of Industry
+
+Every great factory starts with a single cog. Create IronWoven: Age of Industry is built for players who love industrial engineering, mechanical automation, trains and exploration in Minecraft.
+
+If the modpack has inspired your next factory, railway or engineering adventure, your voluntary support can help keep its development moving. Behind every working machine is time spent testing, troubleshooting and refining the experience.
 
 <p align="center">
-  <a href="https://github.com/sponsors/alexth110987"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/GitHub%20Sponsors-Support%20me-9333ea?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=white"></a>
-  <a href="https://paypal.me/SoKkada"><img alt="Donate with PayPal" src="https://img.shields.io/badge/PayPal-Make%20a%20donation-0070BA?style=for-the-badge&amp;logo=paypal&amp;logoColor=white"></a>
+  <a href="https://github.com/sponsors/alexth110987"><img alt="Sponsor on GitHub" src="https://img.shields.io/badge/GitHub%20Sponsors-Fuel%20development-A86D3B?style=for-the-badge&amp;logo=githubsponsors&amp;logoColor=fff4dc&amp;labelColor=273330"></a>
+  <a href="https://paypal.me/SoKkada"><img alt="Support via PayPal" src="https://img.shields.io/badge/PayPal-Support%20the%20workshop-B08A50?style=for-the-badge&amp;logo=paypal&amp;logoColor=fff4dc&amp;labelColor=273330"></a>
 </p>
 
-## Why sponsor me?
+### 🔧 Keep the workshop running
 
-Your voluntary support can help make more time and resources available for:
-
-- Testing mod compatibility, investigating crashes and improving stability.
-- Refining the client and dedicated server-pack experience.
-- Improving progression, documentation and the overall player experience.
-
-## Choose how to support
-
-| Method | Details |
+| Workshop | What your support can help with |
 | --- | --- |
-| [GitHub Sponsors](https://github.com/sponsors/alexth110987) | One-time or monthly support when my sponsor profile is available. |
-| [PayPal](https://paypal.me/SoKkada) | A direct, voluntary contribution. |
+| ⚙️ **Engineering bay** | Mod compatibility, automation and progression testing. |
+| 🚂 **Transport depot** | Refining trains, transport and the overall player experience. |
+| 🏭 **Testing workshop** | Investigating crashes, stability and dedicated server-pack issues. |
+| 📜 **Blueprint archive** | Clearer documentation, troubleshooting and project improvements. |
 
-## No budget? No problem!
+### 🤝 Every cog counts
 
-You can also help by sharing the pack, reporting reproducible bugs through the [public issue tracker](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/issues), or leaving constructive feedback. Third-party mods and assets remain the work of their respective creators; your contribution supports my work on the modpack.
+You don't need to donate to make a difference. Play the pack, share your creations, report reproducible issues or give constructive feedback. See the [contribution guidelines](CONTRIBUTING.md) and [public issue tracker](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/issues).
 
-Sponsorship is completely optional. Contributions do not purchase features, access, priority support or guaranteed delivery dates.
+[GitHub Sponsors](https://github.com/sponsors/alexth110987) offers one-time or monthly support when the profile is available; [PayPal](https://paypal.me/SoKkada) offers direct voluntary contributions.
 
----
+Sponsorship supports my work on the modpack, not ownership of third-party mods or assets. Contributions are optional and do not purchase beta access, priority support, features or guaranteed delivery dates.
 
-<p align="center"><strong>Thank you for being part of the journey. 💜</strong><br>— SoKkada</p>
+> **Together, we keep the machines turning.**  
+> Thank you for being part of the Age of Industry. — SoKkada
