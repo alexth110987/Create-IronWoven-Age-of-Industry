@@ -39,13 +39,9 @@ If the modpack has inspired your next factory, railway or engineering adventure,
 
 ### 🔧 Keep the workshop running
 
-| [Open Engineering bay ↗](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/blob/main/MOD_INFORMATION.md) | [Open Transport depot ↗](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/blob/main/PROJECT_OVERVIEW.md) |
-| :---: | :---: |
 | [![Engineering bay — open documentation](assets/ironwoven-card-engineering-v3.svg)](MOD_INFORMATION.md) | [![Transport depot — open documentation](assets/ironwoven-card-transport-v3.svg)](PROJECT_OVERVIEW.md) |
-| [Open Testing workshop ↗](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/blob/main/KNOWN_ISSUES.md) | [Open Blueprint archive ↗](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/blob/main/GETTING_STARTED.md) |
+| :---: | :---: |
 | [![Testing workshop — open documentation](assets/ironwoven-card-testing-v3.svg)](KNOWN_ISSUES.md) | [![Blueprint archive — open documentation](assets/ironwoven-card-blueprint-v3.svg)](GETTING_STARTED.md) |
-
-Select a card or its text link to open the corresponding project documentation.
 
 ### 🤝 Every cog counts
 
