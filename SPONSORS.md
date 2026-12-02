@@ -31,3 +31,19 @@ Sponsorship supports my work on the modpack, not ownership of third-party mods o
 
 > **Together, we keep the machines turning.**  
 > Thank you for being part of the Age of Industry. — SoKkada
+
+<!-- IRONWOVEN_CHRONOLOGY
+{
+  "record_id": "IRONWOVEN-MAIN-SPONSORS-20261202-0001",
+  "record_type": "public_sponsorship_page",
+  "created_at": "unknown",
+  "updated_at": "unknown",
+  "verified_at": "2026-12-02T04:28:56Z",
+  "source_ref": [
+    "https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/commit/c38b3cfe2347ea8aa7ed8a137ca72b9d215c74f5",
+    "Public sponsor page reviewed; visible content retained unchanged."
+  ],
+  "timezone_display": "Europe/Amsterdam",
+  "chronology_status": "CURRENT"
+}
+-->
