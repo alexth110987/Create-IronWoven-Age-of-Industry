@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-sponsor-banner-v2.svg" alt="Fuel the Age of Industry — Create IronWoven" width="100%">
+  <img src="https://raw.githubusercontent.com/alexth110987/Create-IronWoven-Age-of-Industry/main/assets/ironwoven-sponsor-banner-v3.svg" alt="Fuel the Age of Industry — Create IronWoven" width="100%">
 </p>
 
 <p align="center"><strong>BUILD · ENGINEER · EXPLORE · TRANSPORT · AUTOMATE</strong></p>
