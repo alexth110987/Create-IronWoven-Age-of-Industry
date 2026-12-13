@@ -20,7 +20,7 @@ This page is for issues that affect a published player-facing pack release.
 
 ## Current Beta build
 
-The official CurseForge page currently lists **v0.1.124.5 Beta** (client and server pack). This page will list confirmed player-facing issues for that published Beta, with:
+See the [README](README.md) for the current verified CurseForge client and matching server-pack files. This page lists confirmed player-facing issues for published builds, with:
 - The affected pack version.
 - What the player may experience.
 - A workaround, when one is known.
@@ -30,7 +30,7 @@ The official CurseForge page currently lists **v0.1.124.5 Beta** (client and ser
 
 Check the [main issue tracker](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/issues) before opening a new report.
 
-Beta testers should use the separate [beta-tester hub](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry-Beta) for test-specific reports.
+Beta testers should use the separate [beta-tester hub](https://github.com/Create-IronWoven/Create-IronWoven-Age-of-Industry-Beta) for test-specific reports.
 
 
 <!-- IRONWOVEN_CHRONOLOGY
@@ -48,4 +48,8 @@ Beta testers should use the separate [beta-tester hub](https://github.com/alexth
   "timezone_display": "Europe/Amsterdam",
   "chronology_status": "INCOMPLETE"
 }
+-->
+
+<!-- IRONWOVEN_CHRONOLOGY
+{"record_id":"IRONWOVEN-MAIN-CURRENT-DOWNLOAD-GUIDANCE-20261213-0004","record_type":"public_download_guidance_maintenance","created_at":"unknown","updated_at":"unknown","verified_at":"unknown","source_ref":["Current published Beta availability is maintained in README.md; older dated release observations are historical.","CurseForge client file 10256834 and linked server file 10256933, API verified 2026-12-12T23:02:31Z. No feature or internal release approval inferred."],"timezone_display":"Europe/Amsterdam","chronology_status":"INCOMPLETE"}
 -->

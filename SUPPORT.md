@@ -18,7 +18,7 @@
 
 ## Is a public pack available?
 
-Yes. The official [CurseForge project page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry) lists the **v0.1.124.5 Beta** client and server pack. Install only from that page and keep client/server file versions matched. Do not use old test files or unofficial mirrors.
+Yes. The official [CurseForge project page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry) offers the Beta client and matching server pack; see the [README](README.md) for the current verified file links. Install only from that page and keep client/server file versions matched. Do not use old test files or unofficial mirrors.
 
 ## Before opening a support issue
 
@@ -55,7 +55,7 @@ Do not upload full world saves, private backups, account data, or third-party mo
 - [Bug or crash report](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/issues/new?template=bug_report.yml)
 - [Installation help](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/issues/new?template=installation_help.yml)
 - [Feature suggestion](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/issues/new?template=feature_suggestion.yml)
-- [Beta-tester hub](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry-Beta)
+- [Beta-tester hub](https://github.com/Create-IronWoven/Create-IronWoven-Age-of-Industry-Beta)
 - Discord invite: to be added when the public invite is ready.
 
 
@@ -74,4 +74,8 @@ Do not upload full world saves, private backups, account data, or third-party mo
   "timezone_display": "Europe/Amsterdam",
   "chronology_status": "INCOMPLETE"
 }
+-->
+
+<!-- IRONWOVEN_CHRONOLOGY
+{"record_id":"IRONWOVEN-MAIN-CURRENT-DOWNLOAD-GUIDANCE-20261213-0005","record_type":"public_download_guidance_maintenance","created_at":"unknown","updated_at":"unknown","verified_at":"unknown","source_ref":["Current published Beta availability is maintained in README.md; older dated release observations are historical.","CurseForge client file 10256834 and linked server file 10256933, API verified 2026-12-12T23:02:31Z. No feature or internal release approval inferred."],"timezone_display":"Europe/Amsterdam","chronology_status":"INCOMPLETE"}
 -->

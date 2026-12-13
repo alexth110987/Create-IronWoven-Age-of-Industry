@@ -19,7 +19,7 @@
 
 ## Current status
 
-The public mod catalogue is not populated yet. A downloadable **v0.1.124.5 Beta** client file and matching server pack are listed on the [official CurseForge project page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry). This page still requires the exact approved manifest before it can publish a detailed per-mod inventory; the live release listing does not replace that manifest.
+The public mod catalogue is not populated yet. A downloadable Beta client file and matching server pack are listed on the [official CurseForge project page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry); see the [README](README.md) for the current verified file links. This page still requires the exact approved manifest before it can publish a detailed per-mod inventory; the live release listing does not replace that manifest.
 
 The public mod list will be shown here when it can be generated from the exact approved CurseForge pack manifest. This avoids guessing from screenshots, old test folders, or mod counts.
 
@@ -57,4 +57,8 @@ The catalogue is updated by private project maintenance automation. Only the fin
   "timezone_display": "Europe/Amsterdam",
   "chronology_status": "INCOMPLETE"
 }
+-->
+
+<!-- IRONWOVEN_CHRONOLOGY
+{"record_id":"IRONWOVEN-MAIN-CURRENT-DOWNLOAD-GUIDANCE-20261213-0006","record_type":"public_download_guidance_maintenance","created_at":"unknown","updated_at":"unknown","verified_at":"unknown","source_ref":["Current published Beta availability is maintained in README.md; older dated release observations are historical.","CurseForge client file 10256834 and linked server file 10256933, API verified 2026-12-12T23:02:31Z. No feature or internal release approval inferred."],"timezone_display":"Europe/Amsterdam","chronology_status":"INCOMPLETE"}
 -->

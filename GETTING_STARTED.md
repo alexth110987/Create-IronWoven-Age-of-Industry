@@ -20,13 +20,13 @@
 
 ## Official download
 
-The official [Create IronWoven: Age of Industry CurseForge page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry) lists the client modpack and a separate dedicated-server pack, both named **v0.1.124.5 Beta** and published on **25 November 2026**. CurseForge is the only approved distribution source.
+The official [Create IronWoven: Age of Industry CurseForge page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry) offers the Beta client and matching server pack. Use the synchronized download links in the [project README](README.md) for the current file versions. CurseForge is the only approved distribution source.
 
 Install the client through the CurseForge application using the project page. For a dedicated server, select the matching **Server Pack** file from the project's Files section; do not substitute the client profile or mix versions.
 
-The current generated repository development version is v0.2.124.5, but the file verified on CurseForge in this check is v0.1.124.5 Beta. Always follow the exact file/version currently listed on CurseForge.
+The internally generated development version can differ from the published file label. Always follow the matching client/server file versions in the README's CurseForge status section.
 
-## Planned game requirements
+## Game requirements
 
 | Component | Target |
 |---|---|
@@ -35,17 +35,17 @@ The current generated repository development version is v0.2.124.5, but the file
 | Java | 21 |
 | Mod source | CurseForge only |
 
-The exact requirements will be confirmed again on the release page when the pack is published.
+Check the exact CurseForge file details before installing.
 
 ## Install the client Beta
 
 1. Install and open the CurseForge application.
 2. Find [Create IronWoven: Age of Industry](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry).
-3. Install the listed **v0.1.124.5 Beta** client file.
+3. Install the current Beta client file linked from the README.
 4. Launch from the installed CurseForge profile.
 5. Check the version displayed in the profile before joining a server.
 
-For server installation, use the matching v0.1.124.5 Beta Server Pack file from the official CurseForge project page. Server setup, compatibility and feature validation remain Beta-stage; do not assume every feature is complete.
+For server installation, use the matching Server Pack file linked from the README. Server setup, compatibility and feature validation remain Beta-stage; do not assume every feature is complete.
 
 Do not manually mix mod files from different pack versions. Client and server files must match the published release instructions.
 
@@ -73,4 +73,8 @@ Read [Support and troubleshooting](SUPPORT.md), check [Known issues](KNOWN_ISSUE
   "timezone_display": "Europe/Amsterdam",
   "chronology_status": "INCOMPLETE"
 }
+-->
+
+<!-- IRONWOVEN_CHRONOLOGY
+{"record_id":"IRONWOVEN-MAIN-CURRENT-DOWNLOAD-GUIDANCE-20261213-0001","record_type":"public_download_guidance_maintenance","created_at":"unknown","updated_at":"unknown","verified_at":"unknown","source_ref":["Current published Beta availability is maintained in README.md; older dated release observations are historical.","CurseForge client file 10256834 and linked server file 10256933, API verified 2026-12-12T23:02:31Z. No feature or internal release approval inferred."],"timezone_display":"Europe/Amsterdam","chronology_status":"INCOMPLETE"}
 -->

@@ -7,12 +7,12 @@ body:
       value: |
         This is a public GitHub issue. The title, answers, comments, and attachments are visible immediately. GitHub also displays your account as the issue author; a nickname does not hide it.
         Do not include real names, contact details, passwords, access tokens, private server addresses, local paths, or private configuration. Inspect any screenshot or log before attaching it.
-        There is no downloadable public release yet. If you are preparing for a future release, say so below.
+        The public Beta is available through CurseForge. Follow the current client and matching server-pack links in the project README; include the exact file version below.
   - type: input
     id: pack-version
     attributes:
       label: Pack version / release
-      placeholder: "Not yet released / exact version"
+      placeholder: "Exact published version / development build"
     validations:
       required: true
   - type: dropdown

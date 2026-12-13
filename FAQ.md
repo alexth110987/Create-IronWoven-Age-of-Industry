@@ -19,7 +19,7 @@
 
 ## Can I download the modpack now?
 
-Yes. The official [CurseForge project page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry) currently lists client and server-pack files **v0.1.124.5 Beta**, published 25 November 2026. Install the client through CurseForge; select the matching Server Pack file for a dedicated server.
+Yes. The official [CurseForge project page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry) offers the Beta client and matching server pack. See the [README](README.md) for the current verified file versions and links. Install the client through CurseForge; select the matching Server Pack file for a dedicated server.
 
 ## Which Minecraft version does the project target?
 
@@ -45,11 +45,11 @@ Use the [main public issue tracker](https://github.com/alexth110987/Create-IronW
 
 Beta access is limited. Open the [beta tester application form](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry/issues/new?template=beta_application.yml) and complete the application. Applications are reviewed manually and submitted as public GitHub issues; do not include personal contact details. Submitting an application does not automatically grant access. The maintainer will respond to applications through GitHub.
 
-A public Beta file is available on CurseForge. Beta tester access to this private repository remains invitation/approval-based.
+A public Beta file is available on CurseForge. Access to the separate private Beta repository remains invitation/approval-based.
 
 ## How is beta testing different from normal player support?
 
-The separate [beta-tester hub](https://github.com/alexth110987/Create-IronWoven-Age-of-Industry-Beta) is for beta-specific test instructions, test results, and tester feedback. Ordinary player questions and problems belong in this repository.
+The separate [beta-tester hub](https://github.com/Create-IronWoven/Create-IronWoven-Age-of-Industry-Beta) is for beta-specific test instructions, test results, and tester feedback. Ordinary player questions and problems belong in this repository.
 
 ## Where is the Discord?
 
@@ -75,4 +75,8 @@ No. The public mod information page may show when a newer compatible-looking fil
   "timezone_display": "Europe/Amsterdam",
   "chronology_status": "INCOMPLETE"
 }
+-->
+
+<!-- IRONWOVEN_CHRONOLOGY
+{"record_id":"IRONWOVEN-MAIN-CURRENT-DOWNLOAD-GUIDANCE-20261213-0002","record_type":"public_download_guidance_maintenance","created_at":"unknown","updated_at":"unknown","verified_at":"unknown","source_ref":["Current published Beta availability is maintained in README.md; older dated release observations are historical.","CurseForge client file 10256834 and linked server file 10256933, API verified 2026-12-12T23:02:31Z. No feature or internal release approval inferred."],"timezone_display":"Europe/Amsterdam","chronology_status":"INCOMPLETE"}
 -->

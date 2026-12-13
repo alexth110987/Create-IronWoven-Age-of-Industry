@@ -26,13 +26,15 @@ This page records public, player-facing changes to Create IronWoven: Age of Indu
 
 ## Published CurseForge Beta
 
-### v0.1.124.5 Beta — 25 November 2026
+See the [README](README.md) for the current synchronized client and matching server-pack downloads. The 12 December 2026 v0.2.149.11 Beta availability is described in the [download clarification](project-updates/curseforge-beta-availability-2026-12-13-metadata-corrected.md). Availability does not imply completed feature or release qualification.
+
+### Historical: v0.1.124.5 Beta — 25 November 2026
 
 - The official CurseForge project lists the client modpack and matching dedicated-server pack for Minecraft 1.21.1 / NeoForge.
 - Download and install from the [official CurseForge project page](https://www.curseforge.com/minecraft/modpacks/create-ironwoven-age-of-industry).
 - This is a Beta build: individual feature validation and compatibility testing remain ongoing. A routine startup/smoke result is not a claim that every feature is complete.
 
-**Version distinction:** the generated current repository version is v0.2.124.5, but the file verified as published on CurseForge during this update is v0.1.124.5 Beta. Use the version shown on the official file page.
+**Version distinction:** at that historical checkpoint, the generated repository version was v0.2.124.5, but the file verified as published on CurseForge during that update was v0.1.124.5 Beta. Use the version shown on the official file page.
 
 <!-- IRONWOVEN_CHRONOLOGY
 {
@@ -75,4 +77,8 @@ This page records public, player-facing changes to Create IronWoven: Age of Indu
   "timezone_display": "Europe/Amsterdam",
   "chronology_status": "INCOMPLETE"
 }
+-->
+
+<!-- IRONWOVEN_CHRONOLOGY
+{"record_id":"IRONWOVEN-MAIN-CURRENT-DOWNLOAD-GUIDANCE-20261213-0007","record_type":"public_download_guidance_maintenance","created_at":"unknown","updated_at":"unknown","verified_at":"unknown","source_ref":["Current published Beta availability is maintained in README.md; older dated release observations are historical.","CurseForge client file 10256834 and linked server file 10256933, API verified 2026-12-12T23:02:31Z. No feature or internal release approval inferred."],"timezone_display":"Europe/Amsterdam","chronology_status":"INCOMPLETE"}
 -->
