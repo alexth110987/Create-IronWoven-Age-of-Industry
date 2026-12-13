@@ -19,6 +19,8 @@
 This page contains reviewed, player-facing announcements and information for the general IronWoven player community. It does not contain beta-only testing instructions or private development notes.
 
 <!-- IRONWOVEN_PUBLICATION_INDEX:START -->
+- **2026-12-13** — [IronWoven v0.2.149.11 Beta — download clarification](project-updates/curseforge-beta-availability-2026-12-13-metadata-corrected.md) — Confirms the linked v0.2.149.11 downloads and supersedes older release availability statements.
+
 - **2026-11-26** — [CurseForge Beta downloads are available](project-updates/curseforge-beta-availability-2026-11-26.md) — Confirms the current public CurseForge Beta client and server downloads and the correct version source.
 
 <!-- IRONWOVEN_PUBLICATION_INDEX:END -->
